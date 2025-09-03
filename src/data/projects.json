@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "E-Commerce Web Application",
+    "description": "A full-stack e-commerce platform with user authentication, product management, shopping cart, and payment integration using Stripe.",
+    "image": "https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "technologies": ["React", "Node.js", "MongoDB", "Express", "Stripe"],
+    "githubUrl": "https://github.com/yourusername/ecommerce-app",
+    "liveUrl": "https://your-ecommerce-app.vercel.app",
+    "category": "Full Stack"
+  },
+  {
+    "id": 2,
+    "title": "Weather Forecast Dashboard",
+    "description": "A responsive weather application that displays current weather and 7-day forecasts with beautiful UI and location-based services.",
+    "image": "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "technologies": ["React", "TypeScript", "Tailwind CSS", "OpenWeather API"],
+    "githubUrl": "https://github.com/yourusername/weather-dashboard",
+    "liveUrl": "https://your-weather-app.vercel.app",
+    "category": "Frontend"
+  },
+  {
+    "id": 3,
+    "title": "Task Management System",
+    "description": "A collaborative task management tool with real-time updates, drag-and-drop functionality, and team collaboration features.",
+    "image": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "technologies": ["React", "Firebase", "Material-UI", "React DnD"],
+    "githubUrl": "https://github.com/yourusername/task-manager",
+    "liveUrl": "https://your-task-manager.vercel.app",
+    "category": "Full Stack"
+  },
+  {
+    "id": 4,
+    "title": "Machine Learning Price Predictor",
+    "description": "A machine learning model that predicts house prices based on various features, with a Flask web interface for user interaction.",
+    "image": "https://images.pexels.com/photos/186461/pexels-photo-186461.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "technologies": ["Python", "Scikit-learn", "Flask", "Pandas", "NumPy"],
+    "githubUrl": "https://github.com/yourusername/price-predictor",
+    "liveUrl": "#",
+    "category": "Machine Learning"
+  }
+]

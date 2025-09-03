@@ -1,0 +1,29 @@
+{
+  "programmingLanguages": [
+    { "name": "JavaScript", "level": 90 },
+    { "name": "Python", "level": 85 },
+    { "name": "Java", "level": 80 },
+    { "name": "C++", "level": 75 },
+    { "name": "TypeScript", "level": 70 }
+  ],
+  "frameworks": [
+    { "name": "React", "level": 90 },
+    { "name": "Node.js", "level": 85 },
+    { "name": "Express.js", "level": 80 },
+    { "name": "Next.js", "level": 75 },
+    { "name": "Flask", "level": 70 }
+  ],
+  "databases": [
+    { "name": "MongoDB", "level": 85 },
+    { "name": "MySQL", "level": 80 },
+    { "name": "PostgreSQL", "level": 75 },
+    { "name": "Firebase", "level": 85 }
+  ],
+  "tools": [
+    { "name": "Git & GitHub", "level": 90 },
+    { "name": "VS Code", "level": 95 },
+    { "name": "Docker", "level": 70 },
+    { "name": "AWS", "level": 65 },
+    { "name": "Figma", "level": 75 }
+  ]
+}
